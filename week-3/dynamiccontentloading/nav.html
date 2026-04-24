@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Books</h3>
+
+<button onclick="load('gatsby.html')">The Great Gatsby</button><br><br>
+<button onclick="load('mockingbird.html')">To Kill a Mockingbird</button><br><br>
+<button onclick="load('atomic.html')">Atomic Habits</button>
+
+<script>
+function load(page) {
+    parent.frames[1].location.href = page;
+}
+</script>
+
+</body>
+</html>

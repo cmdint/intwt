@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<bookstore>
+
+    <book>
+        <title>The Great Gatsby</title>
+        <author>F. Scott Fitzgerald</author>
+        <genre>Fiction</genre>
+        <price>12.99</price>
+        <availability>In Stock</availability>
+    </book>
+
+    <book>
+        <title>To Kill a Mockingbird</title>
+        <author>Harper Lee</author>
+        <genre>Fiction</genre>
+        <price>14.99</price>
+        <availability>In Stock</availability>
+    </book>
+
+    <book>
+        <title>Sapiens</title>
+        <author>Yuval Noah Harari</author>
+        <genre>Non-Fiction</genre>
+        <price>18.99</price>
+        <availability>Out of Stock</availability>
+    </book>
+
+    <book>
+        <title>Atomic Habits</title>
+        <author>James Clear</author>
+        <genre>Self-Help</genre>
+        <price>17.99</price>
+        <availability>In Stock</availability>
+    </book>
+
+</bookstore>

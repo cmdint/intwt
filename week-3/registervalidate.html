@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration</title>
+<script>
+function validateReg() {
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+    let confirm = document.getElementById("confirm").value;
+
+    if (username.length < 5) {
+        alert("Username must be at least 5 characters");
+        return false;
+    }
+
+    if (password.length < 8) {
+        alert("Password must be at least 8 characters");
+        return false;
+    }
+
+    if (password !== confirm) {
+        alert("Passwords do not match");
+        return false;
+    }
+
+    alert("Registration Successful!");
+    return true;
+}
+</script>
+</head>
+
+<body>
+<h2>Registration Form</h2>
+
+<form onsubmit="return validateReg()">
+    Username: <input type="text" id="username"><br><br>
+    Password: <input type="password" id="password"><br><br>
+    Confirm Password: <input type="password" id="confirm"><br><br>
+
+    <input type="submit" value="Register">
+</form>
+
+</body>
+</html>

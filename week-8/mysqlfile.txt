@@ -1,0 +1,14 @@
+CREATE DATABASE bookstore;
+
+USE bookstore;
+
+CREATE TABLE books (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    title VARCHAR(100),
+    author VARCHAR(100),
+    price DOUBLE
+);
+
+INSERT INTO books (title, author, price) VALUES
+('The Great Gatsby', 'F. Scott Fitzgerald', 500),
+('To Kill a Mockingbird', 'Harper Lee', 400);

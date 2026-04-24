@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<users>
+
+    <user>
+        <username>raksha123</username>
+        
+        <!-- password stored as encrypted -->
+        <password encrypted="true">a8f5f167f44f4964e6c998dee827110c</password>
+        
+        <email>raksha@gmail.com</email>
+
+        <purchaseHistory>
+            <book>
+                <title>The Great Gatsby</title>
+                <date>2026-01-10</date>
+            </book>
+
+            <book>
+                <title>Atomic Habits</title>
+                <date>2026-02-15</date>
+            </book>
+        </purchaseHistory>
+    </user>
+
+
+    <user>
+        <username>user456</username>
+        
+        <password encrypted="true">5f4dcc3b5aa765d61d8327deb882cf99</password>
+        
+        <email>user456@gmail.com</email>
+
+        <purchaseHistory>
+            <book>
+                <title>Sapiens</title>
+                <date>2026-03-01</date>
+            </book>
+        </purchaseHistory>
+    </user>
+
+</users>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Cart</title>
+</head>
+
+<body>
+
+<h3>Books</h3>
+
+<button onclick="add('Harry Potter', 500)">Add Harry Potter (₹500)</button><br><br>
+<button onclick="add('The Alchemist', 300)">Add The Alchemist (₹300)</button><br><br>
+<button onclick="add('Rich Dad Poor Dad', 400)">Add Rich Dad Poor Dad (₹400)</button>
+
+<hr>
+
+<h3>Cart</h3>
+<div id="cart"></div>
+
+<h3>Total: ₹<span id="total">0</span></h3>
+
+<script>
+var cart = [];
+var total = 0;
+
+function add(book, price) {
+    cart.push({name: book, price: price});
+    total += price;
+
+    let data = "";
+    for (let i = 0; i < cart.length; i++) {
+        data += cart[i].name + " - ₹" + cart[i].price + "<br>";
+    }
+
+    document.getElementById("cart").innerHTML = data;
+    document.getElementById("total").innerText = total;
+}
+</script>
+
+</body>
+</html>
